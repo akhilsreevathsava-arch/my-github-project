@@ -6,4 +6,4 @@ Conflict line: Master version
 =======
 Conflict line: Feature-A version 
 >>>>>>> feature-A
-Conflict line: Master and Feature-A changes resolvedThis is a revert experiment 
+Conflict line: Master and Feature-A changes resolved

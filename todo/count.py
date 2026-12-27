@@ -4,7 +4,7 @@ from pathlib import Path
 
 def count_tasks(path):
     file = Path(path)
-    return len(file.read_text(encoding="utf-8").splitlines()) + 1 if file.exists() else 1
+    return len(file.read_text(encoding="utf-8").splitlines()) if file.exists() else 0
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:

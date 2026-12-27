@@ -1,0 +1,7 @@
+#!/bin/sh
+# Reject added Python debug statements.
+if git diff --cached --diff-filter=AM -- "*.py" | grep -E '^\+([^+].*)?(print\(|breakpoint\(|DEBUG)' >/dev/null; then
+  echo "Commit blocked: remove debug statements."
+  exit 1
+fi
+exit 0

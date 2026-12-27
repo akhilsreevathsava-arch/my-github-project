@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login</title></head>
+<body>
+  <h1>Login</h1>
+  <form id="login-form" onsubmit="event.preventDefault(); document.getElementById('status').textContent = 'Demo form submitted. No credentials are sent.';">
+    <label for="email">Email</label><input id="email" type="email" autocomplete="username" required>
+    <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required>
+    <button type="submit">Login</button>
+  </form>
+  <p id="status" role="status"></p>
+</body>
+</html>
